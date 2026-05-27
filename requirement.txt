@@ -1,0 +1,20 @@
+user voting app
+epxress app
+
+routers
+candidates
+get: /
+post: /
+
+users
+get :/users/
+get: /vote/candidate/
+
+middleware
+user authentication
+rate limitter
+use helmet
+
+models 
+schema: user, candidate
+password hashing
